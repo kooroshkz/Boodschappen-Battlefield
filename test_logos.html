@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_1b6b8137b6d266db4102e68d68b27c33 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_1b6b8137b6d266db4102e68d68b27c33" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_1b6b8137b6d266db4102e68d68b27c33 = L.map(
+                "map_1b6b8137b6d266db4102e68d68b27c33",
+                {
+                    center: [52.16, 4.49],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_195ca2af6f2178fcf7cc6d9c419abba1 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_195ca2af6f2178fcf7cc6d9c419abba1.addTo(map_1b6b8137b6d266db4102e68d68b27c33);
+        
+    
+            var circle_marker_c87186e69c00fb3c9b7be83ac808b6dc = L.circleMarker(
+                [52.17621299999999, 4.506209],
+                {"bubblingMouseEvents": true, "color": "#FFD100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD100", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_1b6b8137b6d266db4102e68d68b27c33);
+        
+    
+        var popup_9d2c65a934451b633d4d92e54196d515 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_794ece26099eae11f7cc20ad8235c40c = $(`<div id="html_794ece26099eae11f7cc20ad8235c40c" style="width: 100.0%; height: 100.0%;">Jumbo Logo Test</div>`)[0];
+                popup_9d2c65a934451b633d4d92e54196d515.setContent(html_794ece26099eae11f7cc20ad8235c40c);
+            
+        
+
+        circle_marker_c87186e69c00fb3c9b7be83ac808b6dc.bindPopup(popup_9d2c65a934451b633d4d92e54196d515)
+        ;
+
+        
+    
+    
+            circle_marker_c87186e69c00fb3c9b7be83ac808b6dc.bindTooltip(
+                `<div>
+                     Jumbo Store
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b3b1b19ca24274bfabf2d623aae740b1 = L.circleMarker(
+                [52.16513999999999, 4.482619999999998],
+                {"bubblingMouseEvents": true, "color": "#FFD100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD100", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_1b6b8137b6d266db4102e68d68b27c33);
+        
+    
+        var popup_8ec7f8b261f99cb65f5fb8e632af3453 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fc5ffcbd0ca48f3eef84b01f8390637 = $(`<div id="html_2fc5ffcbd0ca48f3eef84b01f8390637" style="width: 100.0%; height: 100.0%;">Jumbo Logo Test</div>`)[0];
+                popup_8ec7f8b261f99cb65f5fb8e632af3453.setContent(html_2fc5ffcbd0ca48f3eef84b01f8390637);
+            
+        
+
+        circle_marker_b3b1b19ca24274bfabf2d623aae740b1.bindPopup(popup_8ec7f8b261f99cb65f5fb8e632af3453)
+        ;
+
+        
+    
+    
+            circle_marker_b3b1b19ca24274bfabf2d623aae740b1.bindTooltip(
+                `<div>
+                     Jumbo Store
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d9c672ff4d1923d093a55b54d81a374f = L.circleMarker(
+                [52.156762000000015, 4.465321000000001],
+                {"bubblingMouseEvents": true, "color": "#FFD100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD100", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_1b6b8137b6d266db4102e68d68b27c33);
+        
+    
+        var popup_e8eb21a82b2ee706d8abf9524b9063fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c91ea783c003a23c571274a9074c63c1 = $(`<div id="html_c91ea783c003a23c571274a9074c63c1" style="width: 100.0%; height: 100.0%;">Jumbo Logo Test</div>`)[0];
+                popup_e8eb21a82b2ee706d8abf9524b9063fa.setContent(html_c91ea783c003a23c571274a9074c63c1);
+            
+        
+
+        circle_marker_d9c672ff4d1923d093a55b54d81a374f.bindPopup(popup_e8eb21a82b2ee706d8abf9524b9063fa)
+        ;
+
+        
+    
+    
+            circle_marker_d9c672ff4d1923d093a55b54d81a374f.bindTooltip(
+                `<div>
+                     Jumbo Store
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_62f5b338500b394f5fcd852cf628d2b3 = L.circleMarker(
+                [52.166639999999994, 4.48197],
+                {"bubblingMouseEvents": true, "color": "#0066CC", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0066CC", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_1b6b8137b6d266db4102e68d68b27c33);
+        
+    
+        var popup_f7be0fe5f613e961d74e9b85f65264b1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb2b6f79d3b99ecd9555f91b299864fd = $(`<div id="html_cb2b6f79d3b99ecd9555f91b299864fd" style="width: 100.0%; height: 100.0%;">Albert Heijn Logo Test</div>`)[0];
+                popup_f7be0fe5f613e961d74e9b85f65264b1.setContent(html_cb2b6f79d3b99ecd9555f91b299864fd);
+            
+        
+
+        circle_marker_62f5b338500b394f5fcd852cf628d2b3.bindPopup(popup_f7be0fe5f613e961d74e9b85f65264b1)
+        ;
+
+        
+    
+    
+            circle_marker_62f5b338500b394f5fcd852cf628d2b3.bindTooltip(
+                `<div>
+                     Albert Heijn Store
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_348b5ffa6247b29c23b9416f822740bd = L.circleMarker(
+                [52.176816, 4.505044],
+                {"bubblingMouseEvents": true, "color": "#0066CC", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0066CC", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_1b6b8137b6d266db4102e68d68b27c33);
+        
+    
+        var popup_ce1e64d624065c902e859ac266d74147 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bac2cd59b860e6b4eae5a14c293d4e04 = $(`<div id="html_bac2cd59b860e6b4eae5a14c293d4e04" style="width: 100.0%; height: 100.0%;">Albert Heijn Logo Test</div>`)[0];
+                popup_ce1e64d624065c902e859ac266d74147.setContent(html_bac2cd59b860e6b4eae5a14c293d4e04);
+            
+        
+
+        circle_marker_348b5ffa6247b29c23b9416f822740bd.bindPopup(popup_ce1e64d624065c902e859ac266d74147)
+        ;
+
+        
+    
+    
+            circle_marker_348b5ffa6247b29c23b9416f822740bd.bindTooltip(
+                `<div>
+                     Albert Heijn Store
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
